@@ -1,6 +1,6 @@
 var builder = WebApplication.CreateBuilder(args);
 var app = builder.Build();
 
-app.MapGet("/", () => "Hola Mundo, primera aplicacion con Docker!!!");
+app.MapGet("/", () => "¡Hola, mundo! Versión 2.0 desplegada automáticamente con GitHub Actions y Render.");
 
 app.Run();
