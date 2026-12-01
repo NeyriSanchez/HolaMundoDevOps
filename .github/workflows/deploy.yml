@@ -33,7 +33,7 @@ jobs:
             neyrisanchez/hola-mundo-devops:1.0
             neyrisanchez/hola-mundo-devops:latest
 
-       - name: Desplegar nueva imagen en Render
+      - name: Desplegar nueva imagen en Render
         env:
           RENDER_API_KEY: ${{ secrets.RENDER_API_KEY }}
           RENDER_SERVICE_ID: ${{ vars.RENDER_SERVICE_ID }}
